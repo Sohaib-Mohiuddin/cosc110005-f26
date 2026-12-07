@@ -19,6 +19,7 @@ from tkinter import ttk
 def main():
     root = tk.Tk()
     root.title('Combine labelled fields in a form')
+    # root.geometry("800x600")
     frame = ttk.Frame(root, padding=20)
     frame.grid(row=0, column=0, sticky="nsew")
     name = tk.StringVar()
@@ -35,14 +36,12 @@ def main():
 
     ttk.Label(frame, text="Display name:").grid(row=0, column=0, sticky="w", padx=5)
     name_entry = ttk.Entry(frame, textvariable=name)
-    name_entry.grid(row=0, column=1, pady=5)
+    name_entry.grid(row=0, column=1, pady=5, sticky="")
     ttk.Label(frame, text="Session:").grid(row=1, column=0, sticky="w", padx=5)
-    ttk.Combobox(frame, textvariable=session, values=["Morning", "Afternoon"],
-                 state="readonly").grid(row=1, column=1, pady=5)
-    ttk.Button(frame, text="Preview registration", command=preview).grid(
-        row=2, column=0, columnspan=2, pady=10)
+    ttk.Combobox(frame, textvariable=session, values=["Morning", "Afternoon", "Evening"], state="readonly").grid(row=1, column=1, pady=5)
+    ttk.Button(frame, text="Preview registration", command=preview).grid(row=2, column=0, columnspan=2, pady=10)
     ttk.Label(frame, textvariable=result).grid(row=3, column=0, columnspan=2)
-    root.bind("<Return>", lambda event: preview())
+    # root.bind("<Return>", lambda event: preview())
     name_entry.focus_set()
     root.mainloop()
 
