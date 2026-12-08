@@ -2,7 +2,7 @@
 
 Tkinter windows, widgets, callbacks, entry fields, choices, and forms.
 
-Six standalone Python demos for the professor to present in numerical order. Each file includes a problem, inputs and outputs, pseudocode, a desk check, and a try-it/discussion prompt.
+Seven standalone Python demos for the professor to present in numerical order. Each file includes a problem, inputs and outputs, pseudocode, a desk check, and a try-it/discussion prompt.
 
 ## Run
 
@@ -12,7 +12,7 @@ From the repository root, using Python 3:
 python3 week-11-demos/01_open_a_window.py
 ```
 
-Replace the filename to run another demo. On Windows, use `py` in place of `python3`. All six demos run with standard Tkinter. Demo 6 also supports the optional `ttkbootstrap` theme and widget styles.
+Replace the filename to run another demo. On Windows, use `py` in place of `python3`. All demos run with standard Tkinter. Demo 6 also supports the optional `ttkbootstrap` theme and widget styles.
 
 ## Teaching sequence
 
@@ -24,6 +24,7 @@ Replace the filename to run another demo. On Windows, use `py` in place of `pyth
 | [04_choose_an_activity.py](04_choose_an_activity.py) | Use radio buttons for one choice |
 | [05_build_a_registration_form.py](05_build_a_registration_form.py) | Combine labelled fields in a form |
 | [06_build_a_study_planner.py](06_build_a_study_planner.py) | Connect validation, list processing, search, sorting, and progress to an interactive dashboard |
+| [07_test_a_ticket_calculator.py](07_test_a_ticket_calculator.py) | Test an interface using a manual test plan |
 
 ## Demo 6 — Study Session Planner
 
@@ -53,6 +54,10 @@ For later review, use this project to preview Week 12's interface state and resi
 Try entering minutes `0`, `1`, `180`, and `181`. Then add two sessions, filter to the second, and mark it done. Clear the filter and check which row changed. Toggle **Shortest first** and repeat the check after removing a row. Use Tab and Enter to submit from either text field, and resize the window to see how the table grows.
 
 Hover over a control or pause on it while tabbing to read its tooltip. Hover over the progress bar to see what counts toward the goal. Press Escape to dismiss a tooltip.
+
+## Demo 7 — Campus Event Tickets
+
+Follow the [ticket calculator test plan](07_ticket_calculator_test_plan.md) to launch the demo and test it through its window. Record actual results for valid and invalid quantities, ticket selection, reset, keyboard navigation, and resizing. The final exercise shows how to report and retest a boundary defect.
 
 ## Classroom flow
 

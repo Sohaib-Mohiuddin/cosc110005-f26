@@ -758,6 +758,12 @@
   "week-11-demos/05_build_a_registration_form.py": {
     "mode": "gui"
   },
+  "week-11-demos/06_build_a_study_planner.py": {
+    "mode": "gui"
+  },
+  "week-11-demos/07_test_a_ticket_calculator.py": {
+    "mode": "gui"
+  },
   "week-12-demos/01_manage_counter_state.py": {
     "mode": "gui"
   },

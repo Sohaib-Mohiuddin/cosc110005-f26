@@ -3,6 +3,7 @@
 
 # print(add(200, 200))
 nums = [1, 2, 3, 4, 50, 20, 40]
+
 def is_true(nums:list):
     for num in nums:
         if (num == 20):
